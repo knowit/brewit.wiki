@@ -1,4 +1,4 @@
-Faggruppen for ølbrygging i Knowit har fire hoveddeler:
+Brewit en faggruppe for ølbrygging og Internet of Things Knowit har fire hoveddeler:
 
 * Dashboard (view, samt ansvar for felles API)
 * Tappetårn (flowmeter etc.)
