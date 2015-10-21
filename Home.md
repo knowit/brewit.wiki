@@ -5,3 +5,4 @@ Faggruppen for ølbrygging i Knowit har fire hoveddeler:
 * Breumester (automatisert kok)
 * BrewPi (hardware, måling)
 
+Vi er på slack her: knowitoslo.slack.com #brewit
